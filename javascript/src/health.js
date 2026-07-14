@@ -1,6 +1,7 @@
 // The only routes that exist in the seed. Health proves the toolchain works on Day 1;
 // the real FleetLink routes are generated from the FSD across Modules 2.C–2.D.
 export function registerHealthRoutes(app) {
+  
   app.get('/health', (_req, res) => {
     res.json({
       status: 'ok',
